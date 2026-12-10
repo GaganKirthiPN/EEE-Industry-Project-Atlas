@@ -1,11 +1,37 @@
-# 2. Smart Grids & AI Data Center Power
+# 2. Smart Grids and AI Data-Centre Power
 
-**Focus:** High-voltage T&D, substation automation, renewable grid codes, hyperscale AI data center 2N power.
+## Track focus
+Power-system studies, distribution automation, protection concepts, renewable integration, microgrids, power quality, and critical data-centre electrical infrastructure.
 
-**Budget stated in source:** Rs. 5,000 - 10,000 (Software-Led)
+**Source-workbook budget reference:** Rs. 5,000-10,000 (software-led). This is a source estimate, not a current quotation.  
+**Source-workbook sectors:** utilities, hyperscale data centres, power EPCs, and grid equipment suppliers.  
+**Tools listed in the source:** ETAP, DIgSILENT PowerFactory, PSCAD, AutoCAD Electrical, and IEC 61850.
 
-**Hiring sectors stated in source:** Utilities, Hyperscale Data Centers, Power EPCs, Grid OEMs
+## Skills to develop
+- Three-phase systems, load flow, short-circuit concepts, per-unit calculations, and protection fundamentals.
+- Transformers, switchgear, CTs/VTs, earthing, UPS, generator, and distribution-board fundamentals.
+- Relay coordination concepts, power quality, harmonics, and disturbance interpretation.
+- Microgrid and renewable integration concepts, load forecasting, and energy management.
+- Single-line diagrams, technical documentation, test procedures, and commissioning records.
 
-**Primary software stack stated in source:** ETAP, DIgSILENT PowerFactory, PSCAD, AutoCAD Electrical, IEC 61850
+## Portfolio project routes
 
-See the CSV catalogues for the detailed skills, credentials and project proposals.
+| Level | Project | Evidence to publish |
+|---|---|---|
+| Foundation | Load-flow and voltage-drop study for a small distribution network | SLD, assumptions, calculations, simulation results |
+| Foundation | Power-quality analysis using an open sample dataset | Python notebook, event classification, plots |
+| Intermediate | Protection coordination study on a simulated feeder | Relay curves, fault cases, coordination report |
+| Intermediate | UPS-generator critical-load availability model for a data centre | Load schedule, redundancy model, scenario analysis |
+| Advanced | IEC 61850 substation communication learning demonstrator | Simulated data model, message mapping, test logs |
+| Advanced | Renewable microgrid energy-management simulation | Dispatch logic, load profiles, performance metrics |
+
+## Suggested roles to research
+Electrical Design Engineer, Protection and Control Engineer, Testing and Commissioning Engineer, Power Systems Studies Engineer, Data-Centre Electrical Engineer, and Energy Management Engineer.
+
+## Deliverables
+Publish a readable SLD, assumptions, calculations, simulation files, protection philosophy, test cases, result plots, and limitations. Distinguish a software study from site testing or an approved design.
+
+## Safety
+Never connect a home-built system to the utility grid or live switchgear. Do not conduct live relay, CT/PT, transformer, earthing, or high-voltage tests without qualified supervision, approved procedures, and correctly rated equipment.
+
+Company names in the source datasets are research leads only; they do not establish employer endorsement or internal project requirements.

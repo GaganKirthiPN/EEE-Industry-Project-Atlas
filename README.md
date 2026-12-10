@@ -1,97 +1,106 @@
 # EEE Industry & Career Intelligence Atlas
 
-A structured industry and career intelligence resource for Electrical and Electronics Engineering students. This repository brings together specialization pathways, technical skill matrices, certifications and professional development resources, project proposals, company directories, and career-planning references.
+A research-led Electrical and Electronics Engineering (EEE) career and project resource. The repository organizes specialization pathways, technical skills, professional-development references, project proposals, Indian employer research, and preserved source workbooks.
 
-## At a glance
+## Repository snapshot
 
-- **4 specialization tracks** from the career blueprint workbook
-- **25 technical skill-matrix entries**
-- **20 certification, membership and event entries**
-- **20 master-dashboard flagship project proposals**
-- **20 specialization-level flagship project proposals**
-- **180 Indian company directory records**
-- **54 targeted company/recruitment research records** (source snapshot dated 2 Dec 2026)
-- **100 supplemental project ideas**, separately labelled as generated ideas rather than source-workbook facts
+| Resource | Records |
+|---|---:|
+| Specialization tracks | 4 |
+| Technical skill-matrix entries | 50 |
+| Certification, membership and event entries | 20 |
+| Master flagship project proposals | 60 |
+| Specialization flagship project proposals | 20 |
+| Supplemental project ideas before this update | 100 |
+| Indian company directory | 180 |
+| Targeted company research leads | 54 |
+| Project-to-company reference rows | 234 |
+
+Counts describe repository datasets, not independently verified market demand. The 16 new proposals in this update are editorial portfolio suggestions, not employer specifications.
+
+## Start here
+
+1. Read [Getting started](docs/getting-started.md).
+2. Select one of the [four specialization tracks](#specialization-tracks).
+3. Review the [industry project selection guide](docs/industry-project-selection-guide.md).
+4. Apply the [project quality standard](docs/project-quality-standard.md) before publishing a build.
+5. Use company data only as research leads; follow the [company research policy](docs/company-research-policy.md).
 
 ## Project authorship and copyright
 
-**Copyright Â© 2026 Gagan Kirthi P N. All Rights Reserved.**
+**Copyright (C) 2026 Gagan Kirthi P N. All Rights Reserved.**
 
-This is an independently developed project. The author asserts ownership, to the extent protected by applicable law, of the original contributions made to this repository, including original written explanations, documentation, project descriptions and proposals, research synthesis, editorial decisions, and the selection, coordination, and arrangement of its contents.
+This repository is an independently curated and developed project. The author asserts rights, to the extent available under applicable law, in original contributions such as original writing, explanations, documentation, project briefs, research synthesis, editorial decisions, and the selection and arrangement of repository contents.
 
-The project's creative direction, concept development, research effort, and original contributions are attributed to **Gagan Kirthi P N**. Public resources, references, tools, and other source materials may have been consulted during research and development; their use does not transfer ownership of third-party materials to the author.
+The author's concept development, creative direction, organization, and original contributions are attributed to **Gagan Kirthi P N**. Research may consult public sources, tools, standards, company information, and third-party materials. Their use does not transfer ownership of those materials to the author.
 
-### All rights reserved â€” no general licence
+### All rights reserved; no general licence
 
-Unless a separate written permission or licence is expressly provided by the copyright holder, no permission is granted to reproduce, republish, redistribute, commercially exploit, modify, adapt, or create derivative versions of the repository's original protected content. Public access to this repository does not, by itself, grant a licence to reuse its contents.
+Unless a separate licence or express written permission is provided by the relevant rights holder, no permission is granted to reproduce, republish, redistribute, modify, adapt, or commercially exploit the repository's original protected expression. Public GitHub access does not, by itself, grant a reuse licence.
 
-For permission requests, contact the repository owner through [GitHub](https://github.com/GaganKirthiPN).
+This notice applies only to material whose rights the author owns or controls. It does not claim ownership of facts, ideas, methods, engineering principles, trademarks, standards, third-party works, or source material owned by others. Applicable legal exceptions and limitations remain unaffected.
 
-### Third-party materials and attribution
+See [COPYRIGHT.md](COPYRIGHT.md) and [LICENSE](LICENSE). GitHub's display of a LICENSE file does not make this repository open source.
 
-Third-party trademarks, product names, standards, public facts, source links, quoted or adapted material, and content included in preserved source workbooks remain subject to the rights and terms of their respective owners. Users must consult original sources and comply with applicable licences, permissions, and terms. No ownership claim is made over third-party intellectual property.
+## Source hierarchy and evidence labels
 
-Copyright protects eligible original expression, not ideas, procedures, systems, methods, or facts as such. This notice identifies the author's original contributions and does not override third-party rights or expand the scope of copyright protection under applicable law.
+1. `sources/original-workbooks/` preserves the three supplied Excel source workbooks.
+2. `data/` contains normalized datasets derived from those workbooks and separately labelled additions.
+3. Historical vacancy leads retain the wording and date available in the source workbook (2 December 2026). Re-open the official employer source before acting; a historical lead is not a live vacancy.
+4. Company names associated with projects are source-provided or research-alignment references. They do not establish employer endorsement, internal project specifications, or current hiring.
+5. Supplemental project ideas are proposals for learning and portfolio development, not verified company requirements.
 
-See [COPYRIGHT.md](COPYRIGHT.md) for the detailed notice.
+## Specialization tracks
 
-## Source hierarchy and accuracy
+- [1. Power Electronics and EV Systems](project-tracks/power-electronics-ev.md)
+- [2. Smart Grids and AI Data-Centre Power](project-tracks/smart-grids-data-centres.md)
+- [3. Semiconductors and VLSI](project-tracks/semiconductors-vlsi.md)
+- [4. Industrial Robotics and Embedded Systems](project-tracks/robotics-embedded.md)
 
-1. `sources/original-workbooks/` preserves the three supplied Excel files as received for this repository.
-2. `data/` contains normalized CSV exports. Source-derived facts retain their original wording where practical.
-3. Company vacancy/status data is a **historical snapshot** from the research workbook dated 2 Dec 2026. Re-open the official link before applying; never assume an opening is still live.
-4. Companies listed beside projects are associations stated in the source workbook. This does **not** prove that the company is executing that exact project, uses that exact bill of materials, or has a current vacancy.
-5. `supplemental_project_ideas.csv` is a separately labelled expansion of project ideas. Treat these as prompts requiring technical review, not verified source-workbook facts.
+## Combined workbook
 
-## Specialization tracks in the source blueprint
-
-- **1. Power Electronics & EV Systems:** High-efficiency power conversion, EV traction inverters, BMS, SiC/GaN wide-bandgap semiconductors.
-- **2. Smart Grids & AI Data Center Power:** High-voltage T&D, substation automation, renewable grid codes, hyperscale AI data center 2N power.
-- **3. Semiconductors & VLSI:** Digital/Analog IC design, RISC-V/ARM architecture, UVM verification, RTL-to-GDSII physical design.
-- **4. Industrial Robotics & Embedded Systems:** Bare-metal C/C++, FreeRTOS/Zephyr, Embedded Linux (Yocto), ROS 2 SLAM, industrial PLCs.
-
-## Combined Excel workbook
-
-`EEE_Industry_Career_Intelligence_Master.xlsx` provides the normalized datasets in filterable sheets, with a START_HERE guide. The three original Excel workbooks are also preserved unchanged under `sources/original-workbooks/`.
+`EEE_Industry_Career_Intelligence_Master.xlsx` provides a filterable workbook view of the integrated datasets. The three original workbooks are preserved separately under `sources/original-workbooks/`.
 
 ## Repository map
 
+```text
 .
 |-- README.md
 |-- COPYRIGHT.md
+|-- LICENSE
 |-- CONTRIBUTING.md
 |-- SAFETY.md
-|-- LICENSE
+|-- EEE_Industry_Career_Intelligence_Master.xlsx
 |-- data/
 |-- docs/
 |-- project-tracks/
-|-- sources/
-    |-- original-workbooks/
+`-- sources/
+    `-- original-workbooks/
+```
 
-## Suggested use
+## Using the datasets responsibly
 
-- Freshers: begin with the `Entry-Level / Fresher` project proposals, then document tests and measured results.
-- Career planning: use the skill matrix and credential sheet as a checklist, not as a requirement to collect every certificate.
-- Company discovery: filter the India company directory by sector and tier.
-- Application research: use targeted company research as a lead list only; verify role, location, experience, salary and deadline from the official source.
-- Project matching: use `project_to_company_reference.csv` as a research starting point, not as a claim of company endorsement.
+- **Freshers:** choose a foundation or entry-level project and demonstrate measured fundamentals, debugging, and repeatable tests.
+- **Career planning:** use the skill matrix as a study guide, not as a requirement to collect every listed credential.
+- **Company discovery:** filter the company directory by sector and location; verify current products, business units, and hiring locations independently.
+- **Application research:** treat targeted company research as historical leads. Verify role title, eligibility, location, experience, compensation, deadline, and application route on the employer's official source.
+- **Project matching:** use `project_to_company_reference.csv` as a research starting point, not evidence of company endorsement.
+- **Portfolio claims:** clearly state what you personally designed, implemented, measured, reused, or adapted. Credit third-party libraries, tutorials, datasets, and reference designs.
 
-## Data refresh
+## Data refresh and audit trail
 
-Add a dated row to `data/update-log.csv` (create it on first update) with dataset, field changed, source URL, source publication date, checked date, contributor, confidence and next review date. Keep old vacancy snapshots for auditability; do not silently overwrite historical records.
+For each dataset update, append a dated row to `data/update-log.csv` with the dataset, change, source URL, source publication date, checked date, contributor, confidence, and next review date where available. Preserve historical vacancy snapshots; do not silently overwrite them. Do not mark a vacancy active without a current official source.
 
 ## Attribution
 
-When referring to this repository or its original documentation and compilation, please credit:
+When referring to the repository's original documentation or compilation, please credit:
 
 **Gagan Kirthi P N**  
-GitHub: [@GaganKirthiPN](https://github.com/GaganKirthiPN)
+GitHub: [@GaganKirthiPN](https://github.com/GaganKirthiPN)  
+Repository: [EEE-Industry-Project-Atlas](https://github.com/GaganKirthiPN/EEE-Industry-Project-Atlas)
 
-Attribution does not replace the need to obtain permission where permission is required.
+Attribution does not replace permission where permission is legally required.
 
 ---
 
 **Copyright (C) 2026 Gagan Kirthi P N. All Rights Reserved.**
-See [COPYRIGHT.md](COPYRIGHT.md) for the full notice.
-
-Published on GitHub: [GaganKirthiPN/EEE-Industry-Project-Atlas](https://github.com/GaganKirthiPN/EEE-Industry-Project-Atlas).
