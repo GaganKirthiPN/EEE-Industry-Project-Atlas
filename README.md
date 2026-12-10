@@ -1,4 +1,4 @@
-﻿# EEE Industry & Career Intelligence Atlas
+# EEE Industry & Career Intelligence Atlas
 
 A structured industry and career intelligence resource for Electrical and Electronics Engineering students. This repository brings together specialization pathways, technical skill matrices, certifications and professional development resources, project proposals, company directories, and career-planning references.
 
@@ -56,18 +56,17 @@ See [COPYRIGHT.md](COPYRIGHT.md) for the detailed notice.
 
 ## Repository map
 
-```text
 .
-â”œâ”€â”€ README.md
-â”œâ”€â”€ COPYRIGHT.md
-â”œâ”€â”€ CONTRIBUTING.md
-â”œâ”€â”€ SAFETY.md
-â”œâ”€â”€ LICENSE
-â”œâ”€â”€ data/
-â”œâ”€â”€ docs/
-â”œâ”€â”€ project-tracks/
-â””â”€â”€ sources/original-workbooks/
-```
+|-- README.md
+|-- COPYRIGHT.md
+|-- CONTRIBUTING.md
+|-- SAFETY.md
+|-- LICENSE
+|-- data/
+|-- docs/
+|-- project-tracks/
+|-- sources/
+    |-- original-workbooks/
 
 ## Suggested use
 
@@ -92,7 +91,7 @@ Attribution does not replace the need to obtain permission where permission is r
 
 ---
 
-**Copyright Â© 2026 Gagan Kirthi P N. All Rights Reserved.**  
+**Copyright (C) 2026 Gagan Kirthi P N. All Rights Reserved.**
 See [COPYRIGHT.md](COPYRIGHT.md) for the full notice.
 
 Published on GitHub: [GaganKirthiPN/EEE-Industry-Project-Atlas](https://github.com/GaganKirthiPN/EEE-Industry-Project-Atlas).
