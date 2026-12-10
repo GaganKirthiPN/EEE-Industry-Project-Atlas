@@ -1,0 +1,13 @@
+﻿Tier category,Profile and scale,Compensation / stability profile,Typical entry / hiring bar
+Tier Category,Profile & Scale,Compensation & Stability Profile,Typical Entry / Hiring Bar
+Tier 1,"Global Product Leaders, Semiconductor Giants, Maharatna PSUs & Global R&D Centers","Top-of-market pay, deep R&D budgets, highest 30-year institutional stability","GATE top ranks, Tier-1 college placements, or strong specialized experience/M.Tech"
+Tier 2,"Large Indian Conglomerates, Major OEMs, Established Global Tier-1 Suppliers & Flagship Fabs","Strong competitive pay, large-scale manufacturing & product ownership, high stability","Strong core fundamentals, campus hiring, or 2+ years domain experience"
+Tier 3,"Listed Mid-Cap Component Makers, EPC Contractors, EMS/OSAT & Specialized Engineering Services","Solid market pay, rapid hands-on exposure to client projects & hardware builds",Accessible entry point for freshers & mid-level engineers; great stepping stone
+Tier 4,"Funded Deep-Tech Startups, IIT/IISc Spin-offs, EV/Drone/Robotics Innovators","High learning curve, end-to-end system ownership, ESOP upside (higher risk/reward)","Skill-first hiring (projects, hackathons, prototyping) over pedigree"
+Company Count Summary by Sector & Tier,,,
+Sector / Specialization,Tier 1,Tier 2,Tier 3
+Power Electronics & EV Systems,11,12,11
+Smart Grids & AI Data Center Power,9,12,12
+Semiconductor Design & Fabrication (VLSI),14,12,11
+Industrial Robotics & Embedded Systems,10,12,11
+Grand Total,,,

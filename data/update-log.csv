@@ -1,0 +1,2 @@
+﻿Date,Dataset,Action,Source,Status,Next review,Notes
+2026-12-11,Initial integrated repository,Imported and normalized three user-provided Excel workbooks; preserved originals.,See sources/original-workbooks/,Initial baseline,2027-03-11,Company vacancies in the targeted research workbook are dated 2-Dec-2026 and require re-verification.
